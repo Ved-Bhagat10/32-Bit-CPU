@@ -119,14 +119,14 @@ The following waveforms show the execution of instructions and validate the corr
 - Instructions are fetched and decoded correctly
 - Register values are read and passed to the ALU
 - Results are written back to the register file
-![General Operations](images/General_ops_waveform.png)
+![General Operations](03-images/General_ops_waveform.png)
 
 ### **Carry and Overflow Conditions**
 
 - Carry flag is generated correctly for addition and subtraction
 - Overflow flag is triggered for signed arithmetic overflow
 - ALU outputs and flags behave as expected
-![Carry and Overflow](images/Flags_waveform.png)
+![Carry and Overflow](03-images/Flags_waveform.png)
 
 
 
